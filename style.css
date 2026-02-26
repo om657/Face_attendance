@@ -1,0 +1,14 @@
+body { font-family: Arial, sans-serif; background:#f7f7f7; }
+.container { max-width:800px; margin:30px auto; background:#fff; padding:20px; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,.1); }
+h1,h2 { margin-top:0; }
+ul { list-style:none; padding-left:0; }
+ul li { margin:10px 0; }
+label { display:block; margin-top:10px; }
+input { padding:8px; width:100%; box-sizing:border-box; }
+button { margin-top:12px; padding:10px 16px; border:none; background:#007bff; color:white; border-radius:4px; cursor:pointer; }
+.messages .msg { margin:8px 0; padding:8px; border-radius:4px; }
+.msg.success { background:#e6ffed; color:#086b2e; }
+.msg.error { background:#ffe6e6; color:#8b0000; }
+table { width:100%; border-collapse:collapse; }
+table, th, td { border:1px solid #ddd; }
+th, td { padding:8px; text-align:left; }
